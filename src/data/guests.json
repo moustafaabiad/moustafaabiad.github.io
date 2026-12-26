@@ -851,6 +851,32 @@
   "open": 0
  },
  {
+  "id": "aya-fawaz",
+  "invite": "Aya Fawaz",
+  "group": "Family",
+  "people": [
+   {
+    "first": "Aya",
+    "firstAr": "آية",
+    "gender": "F"
+   }
+  ],
+  "open": 0
+ },
+ {
+  "id": "tarek-fawaz",
+  "invite": "Tarek Fawaz",
+  "group": "Family",
+  "people": [
+   {
+    "first": "Tarek",
+    "firstAr": "طارق",
+    "gender": "M"
+   }
+  ],
+  "open": 0
+ },
+ {
   "id": "bassem-oueini",
   "invite": "Bassem Oueini & Dania Medawar",
   "group": "Family",
